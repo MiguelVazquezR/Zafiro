@@ -361,6 +361,34 @@ WHERE e.date IS NOT NULL;
 --       están reflejados en el anticipo y el saldo de cada trámite; permanecen
 --       íntegros en su tabla original (y en el respaldo JSON del repositorio).
 
+-- 3.6 · Los 3 egresos de gasolina que crea la sección 3.3 (para referencia)
+--       Con la base del volcado, el bloque anterior los genera leyendo
+--       `finance_expenses` (ids 11, 12 y 22) y quedan así en el panel:
+--
+--         panel_id           fecha        importe    referencia  descripción
+--         mov_migra_gasto_11 2026-05-06   $  730.00  GAS-11      Gasolina
+--         mov_migra_gasto_12 2026-05-12   $  700.00  GAS-12      Gasolina
+--         mov_migra_gasto_22 2026-05-20   $  700.00  GAS-22      Gasolina
+--         (tipo egreso · Caja general · Combustible y viáticos · facturado)
+--
+--       Si ya eliminaste la tabla `finance_expenses` (o sus filas), descomenta
+--       el bloque siguiente para darlos de alta con los mismos `panel_id`:
+--       no duplica nada porque `panel_id` es único y se usa INSERT IGNORE.
+--
+-- INSERT IGNORE INTO `finance_panel_transactions`
+--   (`panel_id`, `type`, `date`, `amount`, `tax`, `account_id`, `category_id`,
+--    `reference`, `description`, `requires_invoice`, `invoiced`, `created_at`, `updated_at`)
+-- SELECT v.`panel_id`, 'egreso', v.`fecha`, v.`importe`, 0.00, a.`id`, c.`id`,
+--        v.`referencia`, 'Gasolina', 1, 1, v.`creado`, NOW()
+-- FROM (
+--   SELECT 'mov_migra_gasto_11' AS `panel_id`, '2026-05-06' AS `fecha`,  730.00 AS `importe`, 'GAS-11' AS `referencia`, '2026-05-13 01:41:43' AS `creado`
+--   UNION ALL SELECT 'mov_migra_gasto_12', '2026-05-12',  700.00, 'GAS-12', '2026-05-13 01:42:05'
+--   UNION ALL SELECT 'mov_migra_gasto_22', '2026-05-20',  700.00, 'GAS-22', '2026-05-20 02:11:30'
+-- ) v
+-- JOIN `finance_panel_accounts`   a ON a.`panel_id` = 'cta_base_efectivo'
+-- JOIN `finance_panel_categories` c ON c.`panel_id` = 'cat_base_egr_combustible';
+
+
 -- ============================================================================
 -- ============================================================================
 --  SECCIÓN 4/6 · Cabecera del panel (una sola fila compartida)
@@ -454,13 +482,13 @@ ORDER BY t.`date`, t.`id`;
 --  tengas el respaldo de la base. Si prefieres conservarlas, deja el bloque
 --  comentado tal como está (no estorban: ningún código las usa).
 -- ============================================================================
--- SET FOREIGN_KEY_CHECKS = 0;
--- DROP TABLE IF EXISTS `finance_payments`;
--- DROP TABLE IF EXISTS `finance_entries`;
--- DROP TABLE IF EXISTS `finance_invoices`;
--- DROP TABLE IF EXISTS `finance_services`;
--- DROP TABLE IF EXISTS `finance_expenses`;
--- SET FOREIGN_KEY_CHECKS = 1;
+SET FOREIGN_KEY_CHECKS = 0;
+DROP TABLE IF EXISTS `finance_payments`;
+DROP TABLE IF EXISTS `finance_entries`;
+DROP TABLE IF EXISTS `finance_invoices`;
+DROP TABLE IF EXISTS `finance_services`;
+DROP TABLE IF EXISTS `finance_expenses`;
+SET FOREIGN_KEY_CHECKS = 1;
 
 
 
