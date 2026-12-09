@@ -17,3 +17,6 @@ yarn-error.log
 /.fleet
 /.idea
 /.vscode
+
+# Respaldos locales de datos de producción (no se versionan)
+/database/backups

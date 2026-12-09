@@ -47,10 +47,10 @@
         <template #title>Lotes</template>
       </el-menu-item>
 
-      <!-- Opción de Finanzas -->
-      <el-menu-item index="finanzas.index" @click="goToFinanzas">
+      <!-- Módulo de Finanzas (Panel financiero) -->
+      <el-menu-item index="finanzas.panel" @click="openFinanzas('finanzas.panel')">
         <el-icon><Money /></el-icon>
-        <template #title>Gestor de finanzas</template>
+        <template #title>Finanzas</template>
       </el-menu-item>
 
     </el-menu>
@@ -101,7 +101,7 @@ const currentRoute = computed(() => {
   if (route().current('subdivisions.*')) return 'subdivisions.index';
   // Actualizado: Todo lo que sea lotes resaltará "batches.index"
   if (route().current('batches.*')) return 'batches.index';
-  if (route().current('finanzas.*')) return 'finanzas.index';
+  if (route().current('finanzas.*')) return 'finanzas.panel';
   return '';
 });
 
@@ -111,9 +111,10 @@ const navigate = (routeName) => {
   emit('close-drawer');
 };
 
-// Función de navegación clásica para Finanzas
-const goToFinanzas = () => {
-  window.location.href = route('finanzas.index');
+// Función de navegación clásica para los módulos de Finanzas (vistas Blade)
+const openFinanzas = (routeName) => {
+  emit('close-drawer');
+  window.location.href = route(routeName);
 };
 </script>
 
@@ -207,6 +208,42 @@ const goToFinanzas = () => {
 .sidenav-container.is-collapsed :deep(.el-menu-item:hover),
 .sidenav-container.is-mobile :deep(.el-menu-item:hover) {
   transform: none; /* Deshabilitamos el efecto en colapsado o móvil */
+}
+
+/* Submenús (módulo de Finanzas) con el mismo lenguaje visual del menú */
+:deep(.el-sub-menu__title) {
+  border-radius: 16px;
+  margin-bottom: 6px;
+  height: 52px;
+  line-height: 52px;
+  color: #495057;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+:deep(.el-sub-menu__title:hover) {
+  background-color: #f1f3f5 !important;
+  color: #212529 !important;
+  transform: translateX(4px);
+}
+
+.sidenav-container.is-collapsed :deep(.el-sub-menu__title:hover),
+.sidenav-container.is-mobile :deep(.el-sub-menu__title:hover) {
+  transform: none;
+}
+
+:deep(.el-sub-menu.is-active > .el-sub-menu__title) {
+  color: #4f46e5;
+  font-weight: 700;
+}
+
+:deep(.el-sub-menu .el-menu-item) {
+  height: 46px;
+  line-height: 46px;
+  margin-bottom: 4px;
+  padding-left: 52px !important;
+  min-width: 0;
 }
 
 :deep(.el-menu-item.is-active) {

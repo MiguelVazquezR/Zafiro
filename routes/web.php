@@ -1,7 +1,7 @@
 <?php
 
 use App\Http\Controllers\BatchController;
-use App\Http\Controllers\FinanceController;
+use App\Http\Controllers\FinancePanelController;
 use App\Http\Controllers\MessageController;
 use App\Http\Controllers\QuoteController;
 use App\Http\Controllers\SubdivisionController;
@@ -65,39 +65,19 @@ Route::middleware([
     })->name('dashboard');
 
     // ==========================================
-    // RUTAS DEL NUEVO MÓDULO DE FINANZAS
+    // MÓDULO DE FINANZAS
     // ==========================================
     Route::prefix('finanzas')->name('finanzas.')->group(function () {
-        // Vista principal (Aquí cargarás tu archivo .blade.php con React)
-        Route::get('/', [FinanceController::class, 'index'])->name('index');
-
-        // Endpoints API para el frontend en React
-        Route::get('/data', [FinanceController::class, 'getAllData'])->name('data'); // Trae todo inicial (entries, expenses, etc)
-
-        // Trámites
-        Route::post('/entries', [FinanceController::class, 'storeEntry'])->name('entries.store');
-        Route::put('/entries/{financeEntry}', [FinanceController::class, 'updateEntry'])->name('entries.update');
-        Route::delete('/entries/{financeEntry}', [FinanceController::class, 'destroyEntry'])->name('entries.destroy');
-        Route::post('/entries/{financeEntry}/status', [FinanceController::class, 'updateStatus'])->name('entries.update-status');
-
-        // Pagos / Abonos
-        Route::post('/payments', [FinanceController::class, 'storePayment'])->name('payments.store');
-
-        // Gastos
-        Route::post('/expenses', [FinanceController::class, 'storeExpense'])->name('expenses.store');
-        Route::delete('/expenses/{financeExpense}', [FinanceController::class, 'destroyExpense'])->name('expenses.destroy');
-
-        // Servicios
-        Route::post('/services', [FinanceController::class, 'storeService'])->name('services.store');
-        Route::delete('/services/{financeService}', [FinanceController::class, 'destroyService'])->name('services.destroy');
-
-        // Facturación / IVA
-        Route::post('/invoices', [FinanceController::class, 'storeInvoice'])->name('invoices.store');
+        // ------------------------------------------------------------------
+        // PANEL FINANCIERO (cuentas, proyectos, clientes y movimientos)
+        // El estado completo del panel se guarda en `finance_panel_states` y
+        // se desglosa en las tablas `finance_panel_*`.
+        // ------------------------------------------------------------------
+        Route::get('/panel', [FinancePanelController::class, 'show'])->name('panel');
+        Route::get('/panel/state', [FinancePanelController::class, 'state'])->name('panel.state');
+        Route::put('/panel/state', [FinancePanelController::class, 'update'])->name('panel.state.update');
     });
 });
-
-// Endpoint de Registro Rápido (WhatsApp)
-Route::get('/finanzas/quick', [FinanceController::class, 'quickRecord'])->name('finanzas.quick');
 
 
 // ** works routes **

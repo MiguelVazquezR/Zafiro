@@ -3,27 +3,39 @@
 namespace Database\Seeders;
 
 // use Illuminate\Database\Console\Seeds\WithoutModelEvents;
+use App\Models\User;
 use Illuminate\Database\Seeder;
 
 class DatabaseSeeder extends Seeder
 {
     /**
      * Seed the application's database.
+     *
+     * Primero se importan los datos reales de producción (solo en local) y
+     * después se completan las cuentas de desarrollo que falten. Todo es
+     * idempotente, así que se puede correr varias veces sin duplicar nada.
      */
     public function run(): void
     {
-        // \App\Models\User::factory(10)->create();
+        if (! app()->environment('production')) {
+            $this->call(ProduccionDataSeeder::class);
+        }
 
-        \App\Models\User::factory()->create([
-            'name' => 'Admin',
-            'email' => 'admin@ingenieriazafiro.com',
-            'password' => bcrypt('123123123'),
-        ]);
+        $cuentas = [
+            ['name' => 'Admin', 'email' => 'admin@ingenieriazafiro.com', 'password' => '123123123'],
+            ['name' => 'Angel', 'email' => 'angel@gmail.com', 'password' => '321321321'],
+        ];
 
-        \App\Models\User::factory()->create([
-            'name' => 'Angel',
-            'email' => 'angel@gmail.com',
-            'password' => bcrypt('321321321'),
-        ]);
+        foreach ($cuentas as $cuenta) {
+            User::firstOrCreate(
+                ['email' => $cuenta['email']],
+                [
+                    'name' => $cuenta['name'],
+                    'password' => bcrypt($cuenta['password']),
+                    'email_verified_at' => now(),
+                ]
+            );
+        }
     }
 }
+
