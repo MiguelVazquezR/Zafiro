@@ -90,7 +90,7 @@
             <!-- Accesos Rápidos (Módulos principales) -->
             <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
                 
-                <!-- Gestor de Finanzas Destacado -->
+                <!-- Panel financiero destacado -->
                 <div class="lg:col-span-2 bg-gradient-to-br from-slate-800 to-slate-900 rounded-[32px] p-8 md:p-10 shadow-lg text-white relative overflow-hidden flex flex-col justify-between min-h-[250px]">
                     <div class="absolute right-0 top-0 w-64 h-full bg-white/5 skew-x-12 translate-x-20"></div>
                     
@@ -98,13 +98,13 @@
                         <div class="w-14 h-14 bg-white/10 rounded-2xl flex items-center justify-center backdrop-blur-md mb-6 border border-white/10">
                             <el-icon size="28" class="text-emerald-400"><Money /></el-icon>
                         </div>
-                        <h2 class="text-2xl font-black mb-2">Gestor de Finanzas e IVA</h2>
-                        <p class="text-slate-400 font-medium max-w-md">Lleva el control exacto de tus honorarios, facturación, declaraciones al SAT y pagos pendientes de clientes.</p>
+                        <h2 class="text-2xl font-black mb-2">Panel financiero</h2>
+                        <p class="text-slate-400 font-medium max-w-md">Controla cuentas, ingresos, egresos, clientes y proyectos, con reportes de resultados, IVA y comparativo mensual.</p>
                     </div>
 
                     <div class="relative z-10 flex gap-3">
-                        <a :href="route('finanzas.index')" class="inline-flex items-center justify-center bg-emerald-500 hover:bg-emerald-600 text-white px-6 py-3 rounded-xl font-bold transition-colors">
-                            Abrir Gestor <el-icon class="ml-2"><ArrowRight /></el-icon>
+                        <a :href="route('finanzas.panel')" class="inline-flex items-center justify-center bg-emerald-500 hover:bg-emerald-600 text-white px-6 py-3 rounded-xl font-bold transition-colors">
+                            Abrir panel <el-icon class="ml-2"><ArrowRight /></el-icon>
                         </a>
                     </div>
                 </div>
