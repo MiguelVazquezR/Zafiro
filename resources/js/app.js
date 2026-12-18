@@ -16,7 +16,7 @@ import "vue-toastification/dist/index.css";
 import ElementPlus from 'element-plus'
 import 'element-plus/dist/index.css'
 
-const appName = 'Ingeniería Zafiro';
+const appName = 'ASTREA';
 
 // const options = {
 //     // You can set your default options here
@@ -34,6 +34,6 @@ createInertiaApp({
             .mount(el);
     },
     progress: {
-        color: '#FFD700',
+        color: '#002756',
     },
 });

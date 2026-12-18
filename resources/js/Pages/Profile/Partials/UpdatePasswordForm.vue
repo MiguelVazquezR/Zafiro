@@ -15,7 +15,7 @@
                 <div class="md:col-span-2">
                     <label for="current_password" class="block text-sm font-bold text-slate-700 mb-2">Contraseña actual</label>
                     <input id="current_password" ref="currentPasswordInput" v-model="form.current_password" type="password" autocomplete="current-password"
-                        class="w-full md:w-1/2 bg-slate-50 border border-slate-200 text-slate-900 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 focus:border-indigo-500 transition-all" />
+                        class="w-full md:w-1/2 bg-slate-50 border border-slate-200 text-slate-900 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-all" />
                     <InputError :message="form.errors.current_password" class="mt-2" />
                 </div>
 
@@ -23,7 +23,7 @@
                 <div>
                     <label for="password" class="block text-sm font-bold text-slate-700 mb-2">Nueva contraseña</label>
                     <input id="password" ref="passwordInput" v-model="form.password" type="password" autocomplete="new-password"
-                        class="w-full bg-slate-50 border border-slate-200 text-slate-900 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 focus:border-indigo-500 transition-all" />
+                        class="w-full bg-slate-50 border border-slate-200 text-slate-900 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-all" />
                     <InputError :message="form.errors.password" class="mt-2" />
                 </div>
 
@@ -31,7 +31,7 @@
                 <div>
                     <label for="password_confirmation" class="block text-sm font-bold text-slate-700 mb-2">Confirmar nueva contraseña</label>
                     <input id="password_confirmation" v-model="form.password_confirmation" type="password" autocomplete="new-password"
-                        class="w-full bg-slate-50 border border-slate-200 text-slate-900 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 focus:border-indigo-500 transition-all" />
+                        class="w-full bg-slate-50 border border-slate-200 text-slate-900 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-all" />
                     <InputError :message="form.errors.password_confirmation" class="mt-2" />
                 </div>
             </div>
@@ -43,7 +43,7 @@
                 </ActionMessage>
 
                 <button type="submit" :class="{ 'opacity-50 cursor-not-allowed': form.processing }" :disabled="form.processing"
-                    class="bg-indigo-600 text-white px-8 py-3 rounded-xl font-bold hover:bg-indigo-700 transition-all shadow-md">
+                    class="bg-primary text-white px-8 py-3 rounded-xl font-bold hover:bg-primarymid transition-all shadow-md">
                     Guardar Nueva Contraseña
                 </button>
             </div>

@@ -5,7 +5,7 @@
             
             <!-- Encabezado de la página -->
             <div class="flex items-center gap-4 mb-8">
-                <div class="p-3 bg-indigo-100 text-indigo-600 rounded-2xl">
+                <div class="p-3 bg-primarylight text-primary rounded-2xl">
                     <el-icon size="24"><User /></el-icon>
                 </div>
                 <div>

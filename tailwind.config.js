@@ -19,9 +19,13 @@ export default {
                 sans: ['Figtree', ...defaultTheme.fontFamily.sans],
             },
             colors: {
-                primary: '#FFD700',
-                primarylight: '#FFEF99',
-                secondary: '#E6D7B9',
+                // Paleta ASTREA (tomada del logotipo)
+                primary: '#002756',        // Azul marino ASTREA
+                primarymid: '#0B4E96',     // Azul medio (hover / enlaces)
+                primarydark: '#001B3A',    // Azul profundo (footers, tarjetas oscuras)
+                primarylight: '#E6EEF8',   // Azul muy claro (fondos suaves, rings)
+                secondary: '#555C63',      // Gris ASTREA
+                secondarylight: '#E9ECF0', // Gris claro
                 gray1: '#737373',
                 gray1A: '#1A1A1A',
             },

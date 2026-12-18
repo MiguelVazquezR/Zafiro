@@ -21,13 +21,13 @@
                     </div>
 
                     <!-- Nueva Foto (Preview) -->
-                    <div v-show="photoPreview" class="h-24 w-24 rounded-full overflow-hidden border-4 border-indigo-50 shadow-md">
+                    <div v-show="photoPreview" class="h-24 w-24 rounded-full overflow-hidden border-4 border-primarylight shadow-md">
                         <span class="block w-full h-full bg-cover bg-no-repeat bg-center" :style="'background-image: url(\'' + photoPreview + '\');'"></span>
                     </div>
                 </div>
 
                 <div class="flex flex-col sm:flex-row gap-3">
-                    <button type="button" @click.prevent="selectNewPhoto" class="px-4 py-2 bg-indigo-50 text-indigo-600 rounded-xl font-bold text-sm hover:bg-indigo-100 transition-colors">
+                    <button type="button" @click.prevent="selectNewPhoto" class="px-4 py-2 bg-primarylight text-primary rounded-xl font-bold text-sm hover:bg-primarylight transition-colors">
                         Seleccionar nueva foto
                     </button>
                     <button v-if="user.profile_photo_path" type="button" @click.prevent="deletePhoto" class="px-4 py-2 bg-red-50 text-red-600 rounded-xl font-bold text-sm hover:bg-red-100 transition-colors">
@@ -42,7 +42,7 @@
                 <div>
                     <label for="name" class="block text-sm font-bold text-slate-700 mb-2">Nombre completo</label>
                     <input id="name" v-model="form.name" type="text" required autocomplete="name"
-                        class="w-full bg-slate-50 border border-slate-200 text-slate-900 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 focus:border-indigo-500 transition-all" />
+                        class="w-full bg-slate-50 border border-slate-200 text-slate-900 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-all" />
                     <InputError :message="form.errors.name" class="mt-2" />
                 </div>
 
@@ -50,7 +50,7 @@
                 <div>
                     <label for="email" class="block text-sm font-bold text-slate-700 mb-2">Correo electrónico</label>
                     <input id="email" v-model="form.email" type="email" required autocomplete="username"
-                        class="w-full bg-slate-50 border border-slate-200 text-slate-900 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 focus:border-indigo-500 transition-all" />
+                        class="w-full bg-slate-50 border border-slate-200 text-slate-900 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-all" />
                     <InputError :message="form.errors.email" class="mt-2" />
 
                     <div v-if="$page.props.jetstream.hasEmailVerification && user.email_verified_at === null">
@@ -74,7 +74,7 @@
                 </ActionMessage>
 
                 <button type="submit" :class="{ 'opacity-50 cursor-not-allowed': form.processing }" :disabled="form.processing"
-                    class="bg-indigo-600 text-white px-8 py-3 rounded-xl font-bold hover:bg-indigo-700 transition-all shadow-md">
+                    class="bg-primary text-white px-8 py-3 rounded-xl font-bold hover:bg-primarymid transition-all shadow-md">
                     Guardar Cambios
                 </button>
             </div>

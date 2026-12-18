@@ -7,7 +7,7 @@
             <!-- Encabezado de la página -->
             <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-8 px-2">
                 <div class="flex items-center gap-3">
-                    <div class="p-3 bg-indigo-100 text-indigo-600 rounded-2xl">
+                    <div class="p-3 bg-primarylight text-primary rounded-2xl">
                         <el-icon size="24"><Document /></el-icon>
                     </div>
                     <div>
@@ -19,7 +19,7 @@
                 <el-button 
                     @click="router.get(route('quotes.create'))" 
                     type="primary" 
-                    class="one-ui-btn !rounded-xl !border-none !bg-indigo-600 !text-white hover:!bg-indigo-700 shadow-md">
+                    class="one-ui-btn !rounded-xl !border-none !bg-primary !text-white hover:!bg-primarymid shadow-md">
                     <el-icon class="mr-2"><Plus /></el-icon>
                     Nueva Cotización
                 </el-button>
@@ -43,7 +43,7 @@
                     
                     <div class="flex items-center gap-4 w-full md:w-auto justify-between md:justify-end">
                         <div class="text-sm font-semibold text-gray-500">
-                            <span v-if="selectedQuotes.length > 0" class="text-indigo-600 bg-indigo-50 px-3 py-1 rounded-full">
+                            <span v-if="selectedQuotes.length > 0" class="text-primary bg-primarylight px-3 py-1 rounded-full">
                                 {{ selectedQuotes.length }} seleccionado(s)
                             </span>
                         </div>

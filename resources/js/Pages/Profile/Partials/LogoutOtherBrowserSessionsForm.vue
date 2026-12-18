@@ -18,11 +18,11 @@
                 <div v-for="(session, i) in sessions" :key="i" class="flex items-center gap-4 bg-slate-50 border border-slate-100 p-4 rounded-2xl">
                     <div class="p-3 bg-white rounded-xl shadow-sm">
                         <!-- Icono Escritorio -->
-                        <svg v-if="session.agent.is_desktop" class="w-6 h-6 text-indigo-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                        <svg v-if="session.agent.is_desktop" class="w-6 h-6 text-primarymid" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M9 17.25v1.007a3 3 0 01-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0115 18.257V17.25m6-12V15a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 15V5.25m18 0A2.25 2.25 0 0018.75 3H5.25A2.25 2.25 0 003 5.25m18 0V12a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 12V5.25" />
                         </svg>
                         <!-- Icono Móvil -->
-                        <svg v-else class="w-6 h-6 text-indigo-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                        <svg v-else class="w-6 h-6 text-primarymid" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 1.5H8.25A2.25 2.25 0 006 3.75v16.5a2.25 2.25 0 002.25 2.25h7.5A2.25 2.25 0 0018 20.25V3.75a2.25 2.25 0 00-2.25-2.25H13.5m-3 0V3h3V1.5m-3 0h3m-3 18.75h3" />
                         </svg>
                     </div>
@@ -42,7 +42,7 @@
             </div>
 
             <div class="flex items-center mt-8">
-                <button @click="confirmLogout" class="bg-slate-800 text-white px-6 py-3 rounded-xl font-bold hover:bg-slate-900 transition-all shadow-md">
+                <button @click="confirmLogout" class="bg-primary text-white px-6 py-3 rounded-xl font-bold hover:bg-primarymid transition-all shadow-md">
                     Cerrar sesión en otros navegadores
                 </button>
 
@@ -64,7 +64,7 @@
                             ref="passwordInput"
                             v-model="form.password"
                             type="password"
-                            class="mt-2 block w-full bg-slate-50 border border-slate-200 text-slate-900 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 focus:border-indigo-500 transition-all"
+                            class="mt-2 block w-full bg-slate-50 border border-slate-200 text-slate-900 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-all"
                             placeholder="Tu contraseña"
                             autocomplete="current-password"
                             @keyup.enter="logoutOtherBrowserSessions"
@@ -79,7 +79,7 @@
                             Cancelar
                         </button>
                         <button :class="{ 'opacity-50': form.processing }" :disabled="form.processing" @click="logoutOtherBrowserSessions" 
-                                class="px-5 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white font-bold rounded-xl shadow-md transition-all">
+                                class="px-5 py-2.5 bg-primary hover:bg-primarymid text-white font-bold rounded-xl shadow-md transition-all">
                             Confirmar
                         </button>
                     </div>

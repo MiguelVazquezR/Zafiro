@@ -391,7 +391,7 @@ class FinancePanelRepository
         return [
             'version' => self::VERSION_ESQUEMA,
             'meta' => [
-                'empresa' => (string) ($meta['empresa'] ?? 'Ingeniería Zafiro'),
+                'empresa' => (string) ($meta['empresa'] ?? 'ASTREA'),
                 'moneda' => (string) ($meta['moneda'] ?? 'MXN'),
                 'demostracion' => (bool) ($meta['demostracion'] ?? false),
                 'creadoEn' => (string) ($meta['creadoEn'] ?? $estado->created_at?->toIso8601String() ?? ''),
@@ -474,7 +474,7 @@ class FinancePanelRepository
         return [
             'version' => self::VERSION_ESQUEMA,
             'meta' => [
-                'empresa' => $this->texto($meta['empresa'] ?? null) ?? 'Ingeniería Zafiro',
+                'empresa' => $this->texto($meta['empresa'] ?? null) ?? 'ASTREA',
                 'moneda' => $this->texto($meta['moneda'] ?? null) ?? 'MXN',
                 'demostracion' => $this->booleano($meta['demostracion'] ?? false),
                 'creadoEn' => $this->fechaHoraTexto($meta['creadoEn'] ?? null),

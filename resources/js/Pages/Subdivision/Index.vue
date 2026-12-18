@@ -7,7 +7,7 @@
             <!-- Encabezado de la página -->
             <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-8">
                 <div class="flex items-center gap-3">
-                    <div class="p-3 bg-indigo-100 text-indigo-600 rounded-2xl">
+                    <div class="p-3 bg-primarylight text-primary rounded-2xl">
                         <el-icon size="24"><MapLocation /></el-icon>
                     </div>
                     <div>
@@ -19,7 +19,7 @@
                 <el-button 
                     @click="router.get(route('subdivisions.create'))" 
                     type="primary" 
-                    class="one-ui-btn !rounded-xl !border-none !bg-indigo-600 !text-white hover:!bg-indigo-700 shadow-md">
+                    class="one-ui-btn !rounded-xl !border-none !bg-primary !text-white hover:!bg-primarymid shadow-md">
                     <el-icon class="mr-2"><Plus /></el-icon>
                     Nuevo Fraccionamiento
                 </el-button>
@@ -42,7 +42,7 @@
                 </div>
                 <h3 class="text-xl font-bold text-gray-800 mb-2">No hay fraccionamientos</h3>
                 <p class="text-gray-500 max-w-sm mx-auto mb-6">Aún no has registrado ningún desarrollo o fraccionamiento. Comienza agregando el primero.</p>
-                <el-button @click="router.get(route('subdivisions.create'))" type="primary" class="!rounded-xl !bg-indigo-600 hover:!bg-indigo-700 !border-none font-bold shadow-md">
+                <el-button @click="router.get(route('subdivisions.create'))" type="primary" class="!rounded-xl !bg-primary hover:!bg-primarymid !border-none font-bold shadow-md">
                     Crear mi primer fraccionamiento
                 </el-button>
             </div>
