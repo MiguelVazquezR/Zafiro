@@ -1,7 +1,7 @@
 <script setup>
 import { ref } from 'vue';
 import { Head, Link, router } from '@inertiajs/vue3';
-import ApplicationMark from '@/Components/ApplicationMark.vue';
+import ApplicationLogo from '@/Components/ApplicationLogo.vue';
 import Banner from '@/Components/Banner.vue';
 import SideNav from '@/Components/MyComponents/SideNav.vue';
 
@@ -84,7 +84,7 @@ const handleTeamCommand = (command) => {
 
                     <!-- Logo -->
                     <Link :href="route('dashboard')" class="flex items-center">
-                        <ApplicationMark class="block h-10 w-auto" />
+                        <ApplicationLogo class="block h-9 md:h-10 w-auto" />
                     </Link>
                 </div>
 
@@ -125,7 +125,7 @@ const handleTeamCommand = (command) => {
                                  class="h-9 w-9 rounded-full object-cover" 
                                  :src="$page.props.auth.user.profile_photo_url" 
                                  :alt="$page.props.auth.user.name">
-                            <div v-else class="h-9 w-9 rounded-full bg-indigo-100 text-indigo-600 flex items-center justify-center font-bold">
+                            <div v-else class="h-9 w-9 rounded-full bg-primarylight text-primary flex items-center justify-center font-bold">
                                 {{ $page.props.auth.user.name.charAt(0) }}
                             </div>
                             <span class="font-bold text-gray-700 hidden sm:block pr-2 text-sm">{{ $page.props.auth.user.name }}</span>

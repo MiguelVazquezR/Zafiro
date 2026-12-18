@@ -9,7 +9,7 @@
                 </el-button>
                 <div>
                     <h2 class="text-2xl font-bold text-gray-900 tracking-tight">
-                        Editar Lote <span class="text-indigo-600">"{{ batch.name }}"</span>
+                        Editar Lote <span class="text-primary">"{{ batch.name }}"</span>
                     </h2>
                     <p class="text-sm text-gray-500 font-medium mt-0.5">Actualiza dimensiones, precios o estado del terreno</p>
                 </div>
@@ -21,7 +21,7 @@
                     <el-button @click="router.get(route('batches.index'))" class="!rounded-xl !border-none !bg-gray-100 hover:!bg-gray-200 !text-gray-700 font-bold px-6">
                         Cancelar
                     </el-button>
-                    <el-button type="primary" native-type="submit" :loading="form.processing" class="!rounded-xl !bg-indigo-600 hover:!bg-indigo-700 !border-none font-bold px-8 shadow-md">
+                    <el-button type="primary" native-type="submit" :loading="form.processing" class="!rounded-xl !bg-primary hover:!bg-primarymid !border-none font-bold px-8 shadow-md">
                         Guardar Cambios
                     </el-button>
                 </template>

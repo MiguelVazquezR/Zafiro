@@ -1,13 +1,13 @@
 <template>
     <Head>
-        <title>Ingeniería Zafiro | Lotes y Terrenos</title>
-        <meta name="description" content="Descubre soluciones inmobiliarias integrales con ingeniería zafiro. Expertos en venta de terrenos, topografía, obra civil, diseño arquitectónico y acabados de lujo.">
+        <title>ASTREA | Lotes y Terrenos</title>
+        <meta name="description" content="Descubre soluciones inmobiliarias integrales con ASTREA. Expertos en venta de terrenos, topografía, obra civil, diseño arquitectónico y acabados de lujo.">
         <meta name="keywords" content="ingeniería, construcción, materiales, terreno, lote, fraccionamientos, obras, casas, residencias, industria, medicion, topografía, cimientos, drenaje, calles, gps, deslinde">
         <meta name="robots" content="index">
         <meta name="author" content="DTW">
     </Head>
 
-    <div class="relative bg-slate-50 min-h-screen font-sans selection:bg-primary selection:text-black">
+    <div class="relative bg-slate-50 min-h-screen font-sans selection:bg-primary selection:text-white">
         
         <!-- Botón Flotante de WhatsApp -->
         <a class="z-50 w-14 h-14 lg:w-16 lg:h-16 rounded-full bg-green-500 shadow-lg shadow-green-500/30 flex items-center justify-center fixed bottom-6 right-6 hover:scale-110 hover:bg-green-400 transition-all duration-300"
@@ -21,8 +21,8 @@
             <div class="max-w-7xl mx-auto px-6 lg:px-8 flex items-center justify-between">
                 <!-- Logo -->
                 <div class="flex space-x-3 items-center cursor-pointer" @click="$inertia.visit('/')">
-                    <img src="../../../public/images/logo_dark.png" class="h-10 lg:h-12 drop-shadow-sm transition-transform hover:scale-105" alt="Ingeniería Zafiro Logo" />
-                    <span class="font-black text-primary text-xl tracking-tight hidden sm:block">INGENIERÍA ZAFIRO</span>
+                    <img src="../../../public/images/logo_dark.png" class="h-10 lg:h-12 w-auto drop-shadow-sm transition-transform hover:scale-105" alt="ASTREA | Ingeniería Civil Integral" />
+                    
                 </div>
 
                 <!-- Botón Menú Móvil -->
@@ -65,18 +65,18 @@
                     <div class="absolute inset-0 bg-gradient-to-r from-slate-900/90 via-slate-900/50 to-transparent"></div>
                     
                     <div class="absolute inset-0 flex flex-col justify-center p-8 lg:p-16 max-w-2xl">
-                        <span class="px-4 py-1.5 bg-primary/20 text-primary border border-primary/30 rounded-full text-xs font-bold tracking-widest uppercase mb-6 inline-block w-max backdrop-blur-sm">
+                        <span class="px-4 py-1.5 bg-white/10 text-white border border-white/20 rounded-full text-xs font-bold tracking-widest uppercase mb-6 inline-block w-max backdrop-blur-sm">
                             Terrenos en Venta
                         </span>
                         <h1 class="text-4xl lg:text-6xl font-black text-white leading-[1.1] tracking-tight mb-6">
-                            El sitio ideal para encontrar el <span class="text-primary">terreno perfecto</span> para ti.
+                            El sitio ideal para encontrar el <span class="text-primarylight">terreno perfecto</span> para ti.
                         </h1>
                         <p class="text-slate-300 text-lg mb-10 max-w-lg">
                             Desarrollos exclusivos, ubicaciones estratégicas y la certeza jurídica que tu patrimonio necesita.
                         </p>
                         
                         <a href="https://api.whatsapp.com/send?phone=523329281702&text=Hola!%20vi%20tu%20página,%20me%20interesa%20comprar%20un%20terreno"
-                           class="bg-primary text-slate-900 px-8 py-4 rounded-full font-black text-lg hover:bg-primary/90 hover:scale-105 transition-all shadow-lg shadow-primary/20 w-max flex items-center gap-3">
+                           class="bg-primary text-white px-8 py-4 rounded-full font-black text-lg hover:bg-primarymid hover:scale-105 transition-all shadow-lg shadow-primary/20 w-max flex items-center gap-3">
                             Contactar Asesor <i class="fa-solid fa-arrow-right"></i>
                         </a>
                     </div>
@@ -121,7 +121,7 @@
                     </p>
                     <button v-else-if="batchesLocal.length < total_batches" 
                             @click="fetchItemsByPage" 
-                            class="bg-slate-900 hover:bg-slate-800 text-white px-8 py-3.5 rounded-full font-bold transition-all shadow-md flex items-center gap-3 mx-auto">
+                            class="bg-primary hover:bg-primarymid text-white px-8 py-3.5 rounded-full font-bold transition-all shadow-md flex items-center gap-3 mx-auto">
                         Ver más terrenos <i class="fa-solid fa-angle-down"></i>
                     </button>
                 </div>
@@ -129,14 +129,14 @@
         </main>
 
         <!-- Footer Premium -->
-        <footer class="bg-slate-900 pt-16 pb-8 px-6 lg:px-12 rounded-t-[40px] lg:rounded-t-[64px] text-slate-300">
+        <footer class="bg-primary pt-16 pb-8 px-6 lg:px-12 rounded-t-[40px] lg:rounded-t-[64px] text-slate-300">
             <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8 mb-12">
                 
                 <!-- Columna 1: Marca -->
                 <div class="space-y-6">
                     <div class="flex items-center gap-3">
-                        <img class="h-12" src="../../../public/images/logo_light.png" alt="Ingeniería Zafiro Logo Light" />
-                        <span class="font-black text-primary text-xl">INGENIERÍA ZAFIRO</span>
+                        <img class="h-12 w-auto" src="../../../public/images/logo_light.png" alt="ASTREA | Ingeniería Civil Integral" />
+                        
                     </div>
                     <p class="text-sm text-slate-400 leading-relaxed">
                         Construimos confianza y patrimonio. Expertos en venta de terrenos, topografía, y diseño arquitectónico con acabados de lujo.
@@ -147,8 +147,8 @@
                 <div>
                     <h3 class="text-white font-bold text-lg mb-6 uppercase tracking-wider">Desarrollos</h3>
                     <ul class="space-y-3">
-                        <li v-for="(lote, index) in lotes" :key="index" class="text-sm hover:text-primary cursor-pointer transition-colors flex items-center gap-2">
-                            <div class="w-1.5 h-1.5 rounded-full bg-primary/50"></div>
+                        <li v-for="(lote, index) in lotes" :key="index" class="text-sm hover:text-white cursor-pointer transition-colors flex items-center gap-2">
+                            <div class="w-1.5 h-1.5 rounded-full bg-white/40"></div>
                             {{ lote.title }}
                         </li>
                     </ul>
@@ -158,8 +158,8 @@
                 <div>
                     <h3 class="text-white font-bold text-lg mb-6 uppercase tracking-wider">Servicios Especializados</h3>
                     <ul class="space-y-3">
-                        <li v-for="(service, index) in services" :key="index" class="text-sm hover:text-primary cursor-pointer transition-colors flex items-center gap-2">
-                            <div class="w-1.5 h-1.5 rounded-full bg-primary/50"></div>
+                        <li v-for="(service, index) in services" :key="index" class="text-sm hover:text-white cursor-pointer transition-colors flex items-center gap-2">
+                            <div class="w-1.5 h-1.5 rounded-full bg-white/40"></div>
                             {{ service.title }}
                         </li>
                     </ul>
@@ -170,13 +170,13 @@
                     <h3 class="text-white font-bold text-lg mb-6 uppercase tracking-wider">Contáctanos</h3>
                     <ul class="space-y-4">
                         <li class="flex items-start gap-3">
-                            <div class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center shrink-0 text-primary">
+                            <div class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center shrink-0 text-white">
                                 <i class="fa-solid fa-envelope"></i>
                             </div>
                             <span class="text-sm mt-1 break-all">jose.rod@ingenieriazafiro.dtw.com.mx</span>
                         </li>
                         <li class="flex items-start gap-3">
-                            <div class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center shrink-0 text-primary">
+                            <div class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center shrink-0 text-white">
                                 <i class="fa-solid fa-phone"></i>
                             </div>
                             <span class="text-sm mt-1">3312517732</span>
@@ -186,9 +186,9 @@
             </div>
 
             <!-- Footer Bottom -->
-            <div class="max-w-7xl mx-auto border-t border-slate-800 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+            <div class="max-w-7xl mx-auto border-t border-white/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
                 <p class="text-sm text-slate-500">
-                    &copy; {{ currentYear }} Ingeniería Zafiro. Todos los derechos reservados.
+                    &copy; {{ currentYear }} ASTREA. Todos los derechos reservados.
                 </p>
                 <a href="https://dtw.com.mx/" target="_blank" class="flex items-center gap-2 opacity-60 hover:opacity-100 transition-opacity">
                     <span class="text-xs font-bold tracking-widest">POWERED BY</span>

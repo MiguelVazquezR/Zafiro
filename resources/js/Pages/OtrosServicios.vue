@@ -1,13 +1,13 @@
 <template>
     <Head>
-        <title>Ingeniería Zafiro | Otros Servicios</title>
-        <meta name="description" content="Descubre soluciones inmobiliarias integrales con ingeniería zafiro. Expertos en venta de terrenos, topografía, obra civil, diseño arquitectónico y acabados de lujo.">
+        <title>ASTREA | Otros Servicios</title>
+        <meta name="description" content="Descubre soluciones inmobiliarias integrales con ASTREA. Expertos en venta de terrenos, topografía, obra civil, diseño arquitectónico y acabados de lujo.">
         <meta name="keywords" content="ingeniería, construcción, materiales, terreno, lote, fraccionamientos, obras, casas, residencias, industria, medicion, topografía, cimientos, drenaje, calles, gps, deslinde, parcelas, hectáreas, lotificación, cimentación, demolición">
         <meta name="robots" content="index">
         <meta name="author" content="DTW">
     </Head>
 
-    <div class="relative bg-slate-50 min-h-screen font-sans selection:bg-primary selection:text-black">
+    <div class="relative bg-slate-50 min-h-screen font-sans selection:bg-primary selection:text-white">
 
         <!-- MODAL DE VISTA PREVIA (Servicios) -->
         <transition name="fade">
@@ -17,15 +17,15 @@
                 
                 <!-- Contenido del modal -->
                 <div class="relative z-10 w-full max-w-4xl px-4 flex flex-col items-center">
-                    <button @click="closePreview" class="absolute -top-12 right-4 text-white hover:text-primary transition-colors">
+                    <button @click="closePreview" class="absolute -top-12 right-4 text-white hover:text-primarylight transition-colors">
                         <i class="fa-solid fa-xmark text-4xl"></i>
                     </button>
-                    <h2 class="text-primary font-black text-3xl md:text-4xl text-center mb-8 drop-shadow-md">
+                    <h2 class="text-white font-black text-3xl md:text-4xl text-center mb-8 drop-shadow-md">
                         {{ services[currentServiceIndex].title }}
                     </h2>
                     <img class="w-full max-h-[60vh] object-contain rounded-2xl shadow-2xl" :src="services[currentServiceIndex].image" alt="Detalle del servicio">
                     
-                    <button @click="goToContact" class="mt-10 bg-primary text-slate-900 px-8 py-3.5 rounded-full font-black text-lg hover:bg-primary/90 hover:scale-105 transition-all shadow-lg shadow-primary/20 flex items-center gap-3">
+                    <button @click="goToContact" class="mt-10 bg-white text-primary px-8 py-3.5 rounded-full font-black text-lg hover:bg-primarylight hover:scale-105 transition-all shadow-lg shadow-primary/20 flex items-center gap-3">
                         Solicitar Presupuesto <i class="fa-solid fa-arrow-right"></i>
                     </button>
                 </div>
@@ -44,8 +44,8 @@
             <div class="max-w-7xl mx-auto px-6 lg:px-8 flex items-center justify-between">
                 <!-- Logo -->
                 <div class="flex space-x-3 items-center cursor-pointer" @click="$inertia.visit('/')">
-                    <img src="../../../public/images/logo_dark.png" class="h-10 lg:h-12 drop-shadow-sm transition-transform hover:scale-105" alt="Ingeniería Zafiro Logo" />
-                    <span class="font-black text-primary text-xl tracking-tight hidden sm:block">INGENIERÍA ZAFIRO</span>
+                    <img src="../../../public/images/logo_dark.png" class="h-10 lg:h-12 w-auto drop-shadow-sm transition-transform hover:scale-105" alt="ASTREA | Ingeniería Civil Integral" />
+                    
                 </div>
 
                 <!-- Botón Menú Móvil -->
@@ -81,22 +81,22 @@
             
             <!-- Hero Section: Nosotros & Tecnología -->
             <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="bg-slate-900 rounded-[32px] lg:rounded-[48px] overflow-hidden shadow-xl relative min-h-[500px] flex items-center">
+                <div class="bg-primarydark rounded-[32px] lg:rounded-[48px] overflow-hidden shadow-xl relative min-h-[500px] flex items-center">
                     
                     <!-- Fondos decorativos -->
-                    <div class="absolute -left-32 -top-32 w-96 h-96 bg-primary/20 rounded-full blur-3xl opacity-50"></div>
-                    <div class="absolute -right-20 -bottom-20 w-80 h-80 bg-indigo-500/20 rounded-full blur-3xl opacity-50"></div>
+                    <div class="absolute -left-32 -top-32 w-96 h-96 bg-primarymid/30 rounded-full blur-3xl opacity-50"></div>
+                    <div class="absolute -right-20 -bottom-20 w-80 h-80 bg-primarymid/30 rounded-full blur-3xl opacity-50"></div>
 
                     <div class="relative z-10 flex flex-col lg:flex-row items-stretch w-full h-full">
                         
                         <!-- Texto (Lado Izquierdo) -->
                         <div class="flex-1 p-8 lg:p-16 flex flex-col justify-center text-center lg:text-left">
-                            <span class="px-4 py-1.5 bg-primary/20 text-primary border border-primary/30 rounded-full text-xs font-bold tracking-widest uppercase mb-6 inline-block w-max mx-auto lg:mx-0">
+                            <span class="px-4 py-1.5 bg-white/10 text-white border border-white/20 rounded-full text-xs font-bold tracking-widest uppercase mb-6 inline-block w-max mx-auto lg:mx-0">
                                 ¿Por qué elegirnos?
                             </span>
                             <transition name="fade" mode="out-in">
                                 <div :key="currentKirbyIndex">
-                                    <h1 class="text-4xl lg:text-5xl font-black text-primary leading-tight tracking-tight mb-6">
+                                    <h1 class="text-4xl lg:text-5xl font-black text-white leading-tight tracking-tight mb-6">
                                         {{ kirby[currentKirbyIndex].title }}
                                     </h1>
                                     <p class="text-slate-300 text-lg lg:text-xl leading-relaxed max-w-lg mx-auto lg:mx-0">
@@ -106,16 +106,16 @@
                             </transition>
                             
                             <div class="mt-10 flex items-center justify-center lg:justify-start gap-4">
-                                <button @click="prevKirby" class="w-12 h-12 rounded-full border border-slate-700 text-slate-300 hover:bg-slate-800 hover:text-white flex items-center justify-center transition-all">
+                                <button @click="prevKirby" class="w-12 h-12 rounded-full border border-white/20 text-slate-300 hover:bg-white/10 hover:text-white flex items-center justify-center transition-all">
                                     <i class="fa-solid fa-chevron-left"></i>
                                 </button>
                                 <div class="flex gap-2">
                                     <span v-for="(k, idx) in kirby" :key="idx" 
                                           class="w-2.5 h-2.5 rounded-full transition-all duration-300"
-                                          :class="currentKirbyIndex === idx ? 'bg-primary w-6' : 'bg-slate-700'">
+                                          :class="currentKirbyIndex === idx ? 'bg-white w-6' : 'bg-slate-600'">
                                     </span>
                                 </div>
-                                <button @click="nextKirby" class="w-12 h-12 rounded-full border border-slate-700 text-slate-300 hover:bg-slate-800 hover:text-white flex items-center justify-center transition-all">
+                                <button @click="nextKirby" class="w-12 h-12 rounded-full border border-white/20 text-slate-300 hover:bg-white/10 hover:text-white flex items-center justify-center transition-all">
                                     <i class="fa-solid fa-chevron-right"></i>
                                 </button>
                             </div>
@@ -156,8 +156,8 @@
                                  :src="service.image" 
                                  alt="Representación del servicio">
                             <!-- Overlay Hover -->
-                            <div class="absolute inset-0 bg-slate-900/0 group-hover:bg-slate-900/30 transition-colors flex items-center justify-center">
-                                <div class="w-12 h-12 bg-primary text-slate-900 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all scale-75 group-hover:scale-100">
+                            <div class="absolute inset-0 bg-primarydark/0 group-hover:bg-primarydark/40 transition-colors flex items-center justify-center">
+                                <div class="w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all scale-75 group-hover:scale-100">
                                     <i class="fa-solid fa-magnifying-glass-plus"></i>
                                 </div>
                             </div>
@@ -167,7 +167,7 @@
                         <div class="p-8 flex-1 flex flex-col">
                             <h3 class="text-xl font-bold text-slate-900 mb-3">{{ service.title }}</h3>
                             <p class="text-slate-500 leading-relaxed mb-6 flex-1">{{ service.description }}</p>
-                            <button @click="goToContact" class="text-primary font-bold hover:text-slate-900 transition-colors flex items-center gap-2 mt-auto w-max">
+                            <button @click="goToContact" class="text-primary font-bold hover:text-primarymid transition-colors flex items-center gap-2 mt-auto w-max">
                                 Solicitar servicio <i class="fa-solid fa-arrow-right text-sm"></i>
                             </button>
                         </div>
@@ -271,7 +271,7 @@
 
                             <!-- Botón Enviar -->
                             <button type="submit" :disabled="form.processing"
-                                class="w-full sm:w-auto bg-slate-900 text-white px-10 py-4 rounded-full font-black text-lg hover:bg-slate-800 hover:scale-[1.02] disabled:opacity-70 disabled:hover:scale-100 transition-all flex items-center justify-center gap-3 shadow-lg">
+                                class="w-full sm:w-auto bg-primary text-white px-10 py-4 rounded-full font-black text-lg hover:bg-primarymid hover:scale-[1.02] disabled:opacity-70 disabled:hover:scale-100 transition-all flex items-center justify-center gap-3 shadow-lg">
                                 Enviar Mensaje <i class="fa-solid fa-paper-plane"></i>
                             </button>
                         </form>
@@ -283,14 +283,14 @@
         </main>
 
         <!-- Footer Premium -->
-        <footer class="bg-slate-900 pt-16 pb-8 px-6 lg:px-12 rounded-t-[40px] lg:rounded-t-[64px] text-slate-300">
+        <footer class="bg-primary pt-16 pb-8 px-6 lg:px-12 rounded-t-[40px] lg:rounded-t-[64px] text-slate-300">
             <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8 mb-12">
                 
                 <!-- Columna 1: Marca -->
                 <div class="space-y-6">
                     <div class="flex items-center gap-3">
-                        <img class="h-12" src="../../../public/images/logo_light.png" alt="Ingeniería Zafiro Logo Light" />
-                        <span class="font-black text-primary text-xl">INGENIERÍA ZAFIRO</span>
+                        <img class="h-12 w-auto" src="../../../public/images/logo_light.png" alt="ASTREA | Ingeniería Civil Integral" />
+                        
                     </div>
                     <p class="text-sm text-slate-400 leading-relaxed">
                         Construimos confianza y patrimonio. Expertos en venta de terrenos, topografía, y diseño arquitectónico con acabados de lujo.
@@ -301,8 +301,8 @@
                 <div>
                     <h3 class="text-white font-bold text-lg mb-6 uppercase tracking-wider">Desarrollos</h3>
                     <ul class="space-y-3">
-                        <li v-for="(lote, index) in lotes" :key="index" class="text-sm hover:text-primary cursor-pointer transition-colors flex items-center gap-2">
-                            <div class="w-1.5 h-1.5 rounded-full bg-primary/50"></div>
+                        <li v-for="(lote, index) in lotes" :key="index" class="text-sm hover:text-white cursor-pointer transition-colors flex items-center gap-2">
+                            <div class="w-1.5 h-1.5 rounded-full bg-white/40"></div>
                             {{ lote.title }}
                         </li>
                     </ul>
@@ -312,8 +312,8 @@
                 <div>
                     <h3 class="text-white font-bold text-lg mb-6 uppercase tracking-wider">Servicios Especializados</h3>
                     <ul class="space-y-3">
-                        <li v-for="(service, index) in services" :key="index" class="text-sm hover:text-primary cursor-pointer transition-colors flex items-center gap-2">
-                            <div class="w-1.5 h-1.5 rounded-full bg-primary/50"></div>
+                        <li v-for="(service, index) in services" :key="index" class="text-sm hover:text-white cursor-pointer transition-colors flex items-center gap-2">
+                            <div class="w-1.5 h-1.5 rounded-full bg-white/40"></div>
                             {{ service.title }}
                         </li>
                     </ul>
@@ -324,13 +324,13 @@
                     <h3 class="text-white font-bold text-lg mb-6 uppercase tracking-wider">Contáctanos</h3>
                     <ul class="space-y-4">
                         <li class="flex items-start gap-3">
-                            <div class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center shrink-0 text-primary">
+                            <div class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center shrink-0 text-white">
                                 <i class="fa-solid fa-envelope"></i>
                             </div>
                             <span class="text-sm mt-1 break-all">jose.rod@ingenieriazafiro.dtw.com.mx</span>
                         </li>
                         <li class="flex items-start gap-3">
-                            <div class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center shrink-0 text-primary">
+                            <div class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center shrink-0 text-white">
                                 <i class="fa-solid fa-phone"></i>
                             </div>
                             <span class="text-sm mt-1">3312517732</span>
@@ -340,9 +340,9 @@
             </div>
 
             <!-- Footer Bottom -->
-            <div class="max-w-7xl mx-auto border-t border-slate-800 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+            <div class="max-w-7xl mx-auto border-t border-white/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
                 <p class="text-sm text-slate-500">
-                    &copy; {{ currentYear }} Ingeniería Zafiro. Todos los derechos reservados.
+                    &copy; {{ currentYear }} ASTREA. Todos los derechos reservados.
                 </p>
                 <a href="https://dtw.com.mx/" target="_blank" class="flex items-center gap-2 opacity-60 hover:opacity-100 transition-opacity">
                     <span class="text-xs font-bold tracking-widest">POWERED BY</span>

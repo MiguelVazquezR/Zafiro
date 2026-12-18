@@ -1,5 +1,5 @@
 -- ============================================================================
---  ZAFIRO · Ingeniería Zafiro
+--  ASTREA · Sistema de gestión
 --  Adaptación de la base de datos a la versión con "Panel financiero" único
 --  Archivo: database/sql/2026_12_08_adaptacion_panel_financiero.sql
 --  Fecha:   2026-12-08
@@ -399,7 +399,7 @@ SET @panel_sin_cabecera = (SELECT IF(COUNT(*) = 0, 1, 0) FROM `finance_panel_sta
 
 INSERT INTO `finance_panel_states` (`payload`, `meta`, `updated_by`, `created_at`, `updated_at`)
 SELECT NULL,
-       '{"empresa":"Ingeniería Zafiro","moneda":"MXN","demostracion":false}',
+       '{"empresa":"ASTREA","moneda":"MXN","demostracion":false}',
        NULL,
        NOW(),
        NOW()

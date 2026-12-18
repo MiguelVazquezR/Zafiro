@@ -10,7 +10,7 @@
                 <el-icon class="mr-2"><ArrowLeft /></el-icon> Volver a Cotizaciones
             </el-button>
 
-            <el-button @click="printDocument" type="primary" class="!rounded-xl !bg-indigo-600 hover:!bg-indigo-700 !border-none font-bold px-6 shadow-md">
+            <el-button @click="printDocument" type="primary" class="!rounded-xl !bg-primary hover:!bg-primarymid !border-none font-bold px-6 shadow-md">
                 <el-icon class="mr-2"><Printer /></el-icon> Imprimir / Guardar PDF
             </el-button>
         </div>
@@ -28,9 +28,9 @@
                 
                 <!-- Cabecera de la empresa -->
                 <div class="flex items-center space-x-5 mb-8">
-                    <ApplicationMark class="w-20 md:w-28 drop-shadow-sm print:drop-shadow-none" />
-                    <div class="border-l-2 border-[#FFD700] pl-4">
-                        <p class="font-black text-xl md:text-2xl tracking-tight text-gray-900">INGENIERÍA ZAFIRO</p>
+                    <ApplicationMark class="w-16 md:w-20 drop-shadow-sm print:drop-shadow-none" />
+                    <div class="border-l-2 border-primary pl-4">
+                        <p class="font-black text-xl md:text-2xl tracking-tight text-gray-900">ASTREA</p>
                         <p class="text-xs text-gray-500 font-semibold tracking-widest uppercase mt-0.5">Presupuesto de Servicios</p>
                     </div>
                 </div>
@@ -65,8 +65,8 @@
 
                     <!-- Costo Total -->
                     <div class="flex justify-end pt-4">
-                        <div class="bg-[#FFFDF5] border border-[#FFECA8] rounded-[24px] p-6 min-w-[300px] text-right print:bg-transparent print:border-gray-300">
-                            <p class="text-xs font-bold text-amber-700 uppercase tracking-wider mb-1">Costo Total Estimado</p>
+                        <div class="bg-primarylight border border-primary/20 rounded-[24px] p-6 min-w-[300px] text-right print:bg-transparent print:border-gray-300">
+                            <p class="text-xs font-bold text-primary uppercase tracking-wider mb-1">Costo Total Estimado</p>
                             <p class="text-4xl font-black text-gray-900">{{ formatCurrency(quote.data.price) }}</p>
                         </div>
                     </div>

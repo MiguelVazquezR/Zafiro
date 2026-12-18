@@ -28,7 +28,7 @@
             <!-- Botones de Acción (Editar / Eliminar) -->
             <div v-if="$page.props.auth?.user?.id" class="absolute top-3 right-3 flex items-center gap-2">
                 <button @click.stop="router.get(route('subdivisions.edit', subdivision.id))" 
-                        class="w-8 h-8 rounded-full bg-white/80 backdrop-blur-md flex items-center justify-center text-gray-700 hover:bg-white hover:text-indigo-600 shadow-sm transition-all">
+                        class="w-8 h-8 rounded-full bg-white/80 backdrop-blur-md flex items-center justify-center text-gray-700 hover:bg-white hover:text-primary shadow-sm transition-all">
                     <el-icon><Edit /></el-icon>
                 </button>
                 
@@ -46,7 +46,7 @@
         <div class="p-5 flex flex-col flex-1">
             <div class="flex justify-between items-start mb-2 gap-2">
                 <h3 class="text-base font-bold text-gray-900 leading-tight line-clamp-2">{{ subdivision.name }}</h3>
-                <span class="shrink-0 px-2.5 py-1 bg-indigo-50 text-indigo-600 text-[10px] font-bold uppercase tracking-wider rounded-lg">
+                <span class="shrink-0 px-2.5 py-1 bg-primarylight text-primary text-[10px] font-bold uppercase tracking-wider rounded-lg">
                     Lotes {{ subdivision.type }}
                 </span>
             </div>
@@ -73,16 +73,16 @@
 
     <!-- ESTADO: PRÓXIMAMENTE -->
     <section v-else 
-        class="group rounded-[24px] shadow-sm hover:shadow-md transition-all duration-300 h-[420px] cursor-default overflow-hidden relative bg-slate-900 text-white flex flex-col items-center justify-center text-center p-6 border border-slate-800">
+        class="group rounded-[24px] shadow-sm hover:shadow-md transition-all duration-300 h-[420px] cursor-default overflow-hidden relative bg-primarydark text-white flex flex-col items-center justify-center text-center p-6 border border-white/10">
         
         <!-- Fondo Decorativo -->
-        <div class="absolute inset-0 bg-gradient-to-br from-indigo-900/40 to-slate-900 opacity-50"></div>
+        <div class="absolute inset-0 bg-gradient-to-br from-primary/50 to-primarydark opacity-50"></div>
         
         <div class="relative z-10 flex flex-col items-center">
             <div class="w-16 h-16 bg-white/10 backdrop-blur-md rounded-2xl flex items-center justify-center mb-6">
-                <el-icon size="32" class="text-indigo-400"><Clock /></el-icon>
+                <el-icon size="32" class="text-primarylight"><Clock /></el-icon>
             </div>
-            <span class="px-3 py-1 bg-indigo-500/20 text-indigo-300 text-[10px] font-bold uppercase tracking-widest rounded-full mb-4 border border-indigo-500/30">
+            <span class="px-3 py-1 bg-white/10 text-primarylight text-[10px] font-bold uppercase tracking-widest rounded-full mb-4 border border-white/20">
                 Próximamente
             </span>
             <h3 class="text-2xl font-black mb-2">{{ subdivision.name }}</h3>
@@ -93,7 +93,7 @@
 
         <!-- Botones de Acción para Próximamente -->
         <div v-if="$page.props.auth?.user?.id" class="absolute top-3 right-3 flex items-center gap-2 z-20">
-            <button @click.stop="router.get(route('subdivisions.edit', subdivision.id))" class="w-8 h-8 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center text-white hover:bg-white hover:text-indigo-600 transition-all">
+            <button @click.stop="router.get(route('subdivisions.edit', subdivision.id))" class="w-8 h-8 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center text-white hover:bg-white hover:text-primary transition-all">
                 <el-icon><Edit /></el-icon>
             </button>
             <el-popconfirm confirm-button-text="Sí" cancel-button-text="No" confirm-button-type="danger" title="¿Eliminar desarrollo?" @confirm="deleteItem">

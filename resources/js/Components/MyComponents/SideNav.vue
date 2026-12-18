@@ -234,7 +234,7 @@ const openFinanzas = (routeName) => {
 }
 
 :deep(.el-sub-menu.is-active > .el-sub-menu__title) {
-  color: #4f46e5;
+  color: #002756;
   font-weight: 700;
 }
 
@@ -247,8 +247,8 @@ const openFinanzas = (routeName) => {
 }
 
 :deep(.el-menu-item.is-active) {
-  background-color: #e0e7ff !important;
-  color: #4f46e5 !important;
+  background-color: #E6EEF8 !important;
+  color: #002756 !important;
   font-weight: 700;
 }
 

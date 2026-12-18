@@ -32,7 +32,7 @@
                 <template #actions>
                     <el-button 
                         @click="router.get(route('works.invoice', props.work.id))" 
-                        class="!rounded-xl !border-none !bg-slate-800 hover:!bg-slate-900 !text-white font-bold px-6 shadow-md">
+                        class="!rounded-xl !border-none !bg-primary hover:!bg-primarymid !text-white font-bold px-6 shadow-md">
                         <el-icon class="mr-2"><Document /></el-icon> Ver recibo
                     </el-button>
                     
@@ -40,7 +40,7 @@
                         type="primary" 
                         native-type="submit" 
                         :loading="form.processing" 
-                        class="!rounded-xl !bg-indigo-600 hover:!bg-indigo-700 !border-none font-bold px-8 shadow-md">
+                        class="!rounded-xl !bg-primary hover:!bg-primarymid !border-none font-bold px-8 shadow-md">
                         Actualizar Trabajo
                     </el-button>
                 </template>
