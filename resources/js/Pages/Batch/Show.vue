@@ -1,12 +1,12 @@
 <template>
     <Head>
-        <title>{{ batch.data.name }} | Ingeniería Zafiro</title>
-        <meta name="description" content="Descubre soluciones inmobiliarias integrales con ingeniería zafiro. Expertos en venta de terrenos, topografía, obra civil, diseño arquitectónico y acabados de lujo.">
+        <title>{{ batch.data.name }} | ASTREA</title>
+        <meta name="description" content="Descubre soluciones inmobiliarias integrales con ASTREA. Expertos en venta de terrenos, topografía, obra civil, diseño arquitectónico y acabados de lujo.">
         <meta name="robots" content="index">
         <meta name="author" content="DTW">
     </Head>
 
-    <div class="relative bg-slate-50 min-h-screen font-sans selection:bg-primary selection:text-black">
+    <div class="relative bg-slate-50 min-h-screen font-sans selection:bg-primary selection:text-white">
 
         <!-- MODAL GALERÍA DE IMÁGENES -->
         <transition name="fade">
@@ -50,8 +50,8 @@
             <div class="max-w-7xl mx-auto px-6 lg:px-8 flex items-center justify-between">
                 <!-- Logo -->
                 <div class="flex space-x-3 items-center cursor-pointer" @click="$inertia.visit('/')">
-                    <img src="../../../../public/images/logo_dark.png" class="h-10 lg:h-12 drop-shadow-sm transition-transform hover:scale-105" alt="Ingeniería Zafiro Logo" />
-                    <span class="font-black text-primary text-xl tracking-tight hidden sm:block">INGENIERÍA ZAFIRO</span>
+                    <img src="../../../../public/images/logo_dark.png" class="h-10 lg:h-12 w-auto drop-shadow-sm transition-transform hover:scale-105" alt="ASTREA | Ingeniería Civil Integral" />
+                    
                 </div>
 
                 <!-- Botón Menú Móvil -->
@@ -102,7 +102,7 @@
             <div class="mb-8">
                 <div class="flex items-start justify-between gap-4">
                     <div>
-                        <span class="px-3 py-1 bg-primary/20 text-primary border border-primary/30 rounded-full text-[10px] font-black tracking-widest uppercase mb-3 inline-block">
+                        <span class="px-3 py-1 bg-primarylight text-primary border border-primarylight rounded-full text-[10px] font-black tracking-widest uppercase mb-3 inline-block">
                             Terreno en Venta
                         </span>
                         <h1 class="text-3xl lg:text-5xl font-black text-slate-900 tracking-tight">{{ batch.data.name }}</h1>
@@ -131,7 +131,7 @@
                         
                         <!-- Overlay "Ver todas" en la última imagen -->
                         <div v-if="i === 4 && batch.data.images?.length > 5" 
-                             class="absolute inset-0 bg-slate-900/60 hover:bg-slate-900/80 transition-colors flex items-center justify-center text-white font-bold text-lg backdrop-blur-sm">
+                             class="absolute inset-0 bg-primarydark/60 hover:bg-primarydark/80 transition-colors flex items-center justify-center text-white font-bold text-lg backdrop-blur-sm">
                             + Ver todas
                         </div>
                     </div>
@@ -168,10 +168,10 @@
                         </div>
                         <!-- Planos (Si existen) -->
                         <a v-if="batch.data.planos?.length > 0" :href="batch.data.planos[0]?.original_url" target="_blank"
-                           class="bg-indigo-50 p-5 rounded-[24px] border border-indigo-100 shadow-sm flex flex-col items-center justify-center text-center hover:bg-indigo-100 transition-colors cursor-pointer group">
-                            <i class="fa-solid fa-file-pdf text-2xl text-indigo-500 mb-3 group-hover:scale-110 transition-transform"></i>
-                            <p class="text-xs font-bold text-indigo-400 uppercase tracking-wider mb-1">Planos</p>
-                            <p class="text-sm font-black text-indigo-700">Ver Archivo</p>
+                           class="bg-primarylight p-5 rounded-[24px] border border-primarylight shadow-sm flex flex-col items-center justify-center text-center hover:bg-primarylight transition-colors cursor-pointer group">
+                            <i class="fa-solid fa-file-pdf text-2xl text-primarymid mb-3 group-hover:scale-110 transition-transform"></i>
+                            <p class="text-xs font-bold text-primarymid uppercase tracking-wider mb-1">Planos</p>
+                            <p class="text-sm font-black text-primary">Ver Archivo</p>
                         </a>
                         <div v-else class="bg-slate-50 p-5 rounded-[24px] border border-slate-100 flex flex-col items-center justify-center text-center opacity-60">
                             <i class="fa-solid fa-file-pdf text-2xl text-slate-400 mb-3"></i>
@@ -220,7 +220,7 @@
                         </div>
 
                         <a :href="whatsappLink" target="_blank" rel="noopener noreferrer" 
-                           class="w-full bg-slate-900 text-white px-8 py-4 rounded-full font-black text-lg hover:bg-slate-800 hover:scale-[1.02] transition-all flex items-center justify-center gap-3 shadow-lg">
+                           class="w-full bg-primary text-white px-8 py-4 rounded-full font-black text-lg hover:bg-primarymid hover:scale-[1.02] transition-all flex items-center justify-center gap-3 shadow-lg">
                             Contactar Asesor <i class="fa-solid fa-arrow-right"></i>
                         </a>
                         
@@ -234,13 +234,13 @@
         </main>
 
         <!-- FOOTER PREMIUM (Unificado con Lotes.vue) -->
-        <footer class="bg-slate-900 pt-16 pb-8 px-6 lg:px-12 rounded-t-[40px] lg:rounded-t-[64px] text-slate-300 mt-20">
+        <footer class="bg-primary pt-16 pb-8 px-6 lg:px-12 rounded-t-[40px] lg:rounded-t-[64px] text-slate-300 mt-20">
             <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8 mb-12">
                 
                 <div class="space-y-6">
                     <div class="flex items-center gap-3">
-                        <img class="h-12" src="../../../../public/images/logo_light.png" alt="Ingeniería Zafiro Logo Light" />
-                        <span class="font-black text-primary text-xl">INGENIERÍA ZAFIRO</span>
+                        <img class="h-12 w-auto" src="../../../../public/images/logo_light.png" alt="ASTREA | Ingeniería Civil Integral" />
+                        
                     </div>
                     <p class="text-sm text-slate-400 leading-relaxed">
                         Construimos confianza y patrimonio. Expertos en venta de terrenos, topografía, y diseño arquitectónico con acabados de lujo.
@@ -250,8 +250,8 @@
                 <div>
                     <h3 class="text-white font-bold text-lg mb-6 uppercase tracking-wider">Desarrollos</h3>
                     <ul class="space-y-3">
-                        <li v-for="(lote, index) in lotes" :key="index" class="text-sm hover:text-primary cursor-pointer transition-colors flex items-center gap-2">
-                            <div class="w-1.5 h-1.5 rounded-full bg-primary/50"></div>
+                        <li v-for="(lote, index) in lotes" :key="index" class="text-sm hover:text-white cursor-pointer transition-colors flex items-center gap-2">
+                            <div class="w-1.5 h-1.5 rounded-full bg-white/40"></div>
                             {{ lote.title }}
                         </li>
                     </ul>
@@ -260,8 +260,8 @@
                 <div>
                     <h3 class="text-white font-bold text-lg mb-6 uppercase tracking-wider">Servicios Especializados</h3>
                     <ul class="space-y-3">
-                        <li v-for="(service, index) in services" :key="index" class="text-sm hover:text-primary cursor-pointer transition-colors flex items-center gap-2">
-                            <div class="w-1.5 h-1.5 rounded-full bg-primary/50"></div>
+                        <li v-for="(service, index) in services" :key="index" class="text-sm hover:text-white cursor-pointer transition-colors flex items-center gap-2">
+                            <div class="w-1.5 h-1.5 rounded-full bg-white/40"></div>
                             {{ service.title }}
                         </li>
                     </ul>
@@ -271,13 +271,13 @@
                     <h3 class="text-white font-bold text-lg mb-6 uppercase tracking-wider">Contáctanos</h3>
                     <ul class="space-y-4">
                         <li class="flex items-start gap-3">
-                            <div class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center shrink-0 text-primary">
+                            <div class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center shrink-0 text-white">
                                 <i class="fa-solid fa-envelope"></i>
                             </div>
                             <span class="text-sm mt-1 break-all">jose.rod@ingenieriazafiro.dtw.com.mx</span>
                         </li>
                         <li class="flex items-start gap-3">
-                            <div class="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center shrink-0 text-primary">
+                            <div class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center shrink-0 text-white">
                                 <i class="fa-solid fa-phone"></i>
                             </div>
                             <span class="text-sm mt-1">3312517732</span>
@@ -286,9 +286,9 @@
                 </div>
             </div>
 
-            <div class="max-w-7xl mx-auto border-t border-slate-800 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+            <div class="max-w-7xl mx-auto border-t border-white/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
                 <p class="text-sm text-slate-500">
-                    &copy; {{ currentYear }} Ingeniería Zafiro. Todos los derechos reservados.
+                    &copy; {{ currentYear }} ASTREA. Todos los derechos reservados.
                 </p>
                 <a href="https://dtw.com.mx/" target="_blank" class="flex items-center gap-2 opacity-60 hover:opacity-100 transition-opacity">
                     <span class="text-xs font-bold tracking-widest">POWERED BY</span>

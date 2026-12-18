@@ -92,7 +92,7 @@
             <div>
                 <div class="flex items-center justify-between mb-4">
                     <h3 class="text-sm font-bold text-gray-400 uppercase tracking-wider">Registro de Pagos</h3>
-                    <el-button @click="addPayment" type="primary" size="small" class="!rounded-full !bg-indigo-50 !text-indigo-600 !border-none hover:!bg-indigo-100">
+                    <el-button @click="addPayment" type="primary" size="small" class="!rounded-full !bg-primarylight !text-primary !border-none hover:!bg-primarylight">
                         <el-icon class="mr-1"><Plus /></el-icon> Añadir pago
                     </el-button>
                 </div>
@@ -169,8 +169,8 @@ const removePayment = (index) => {
 :deep(.one-ui-input .el-input__wrapper.is-focus),
 :deep(.one-ui-input .el-textarea__inner:focus) {
     background-color: #ffffff;
-    border-color: #6366f1;
-    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1) !important;
+    border-color: #002756;
+    box-shadow: 0 0 0 4px rgba(0, 39, 86, 0.12) !important;
 }
 
 :deep(.el-input-group__prepend) {

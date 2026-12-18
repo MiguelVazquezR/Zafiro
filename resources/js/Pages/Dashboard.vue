@@ -5,19 +5,19 @@
             <!-- Encabezado de Bienvenida -->
             <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 bg-white rounded-[32px] p-8 md:p-10 shadow-sm border border-gray-100 relative overflow-hidden">
                 <!-- Decoración de fondo sutil -->
-                <div class="absolute -right-20 -top-20 w-64 h-64 bg-indigo-50 rounded-full blur-3xl opacity-60"></div>
+                <div class="absolute -right-20 -top-20 w-64 h-64 bg-primarylight rounded-full blur-3xl opacity-60"></div>
                 
                 <div class="relative z-10">
                     <h1 class="text-3xl md:text-4xl font-black text-gray-900 tracking-tight mb-2">
                         Hola, {{ $page.props.auth.user.name.split(' ')[0] }} 👋
                     </h1>
                     <p class="text-gray-500 font-medium text-lg">
-                        Bienvenido al panel de control de Ingeniería Zafiro.
+                        Bienvenido al panel de control de ASTREA.
                     </p>
                 </div>
 
                 <div class="relative z-10 flex gap-3 w-full md:w-auto">
-                    <el-button @click="router.get(route('works.create'))" type="primary" size="large" class="!rounded-2xl !bg-indigo-600 hover:!bg-indigo-700 !border-none font-bold shadow-md w-full md:w-auto px-6">
+                    <el-button @click="router.get(route('works.create'))" type="primary" size="large" class="!rounded-2xl !bg-primary hover:!bg-primarymid !border-none font-bold shadow-md w-full md:w-auto px-6">
                         <el-icon class="mr-2"><Plus /></el-icon> Nuevo Trabajo
                     </el-button>
                 </div>
@@ -31,7 +31,7 @@
                     <!-- Widget: Trabajos -->
                     <div @click="router.get(route('works.index'))" class="bg-white p-6 rounded-[24px] shadow-sm border border-gray-100 cursor-pointer hover:-translate-y-1 hover:shadow-md transition-all group">
                         <div class="flex justify-between items-start mb-4">
-                            <div class="p-3 bg-blue-50 text-blue-600 rounded-2xl group-hover:bg-blue-600 group-hover:text-white transition-colors">
+                            <div class="p-3 bg-primarylight text-primary rounded-2xl group-hover:bg-primary group-hover:text-white transition-colors">
                                 <el-icon size="24"><Briefcase /></el-icon>
                             </div>
                             <el-icon class="text-gray-300"><ArrowRight /></el-icon>
@@ -45,7 +45,7 @@
                     <!-- Widget: Cotizaciones -->
                     <div @click="router.get(route('quotes.index'))" class="bg-white p-6 rounded-[24px] shadow-sm border border-gray-100 cursor-pointer hover:-translate-y-1 hover:shadow-md transition-all group">
                         <div class="flex justify-between items-start mb-4">
-                            <div class="p-3 bg-amber-50 text-amber-600 rounded-2xl group-hover:bg-amber-500 group-hover:text-white transition-colors">
+                            <div class="p-3 bg-secondarylight text-secondary rounded-2xl group-hover:bg-secondary group-hover:text-white transition-colors">
                                 <el-icon size="24"><Document /></el-icon>
                             </div>
                             <el-icon class="text-gray-300"><ArrowRight /></el-icon>
@@ -73,7 +73,7 @@
                     <!-- Widget: Lotes -->
                     <div @click="router.get(route('batches.index'))" class="bg-white p-6 rounded-[24px] shadow-sm border border-gray-100 cursor-pointer hover:-translate-y-1 hover:shadow-md transition-all group">
                         <div class="flex justify-between items-start mb-4">
-                            <div class="p-3 bg-purple-50 text-purple-600 rounded-2xl group-hover:bg-purple-500 group-hover:text-white transition-colors">
+                            <div class="p-3 bg-primarylight text-primarymid rounded-2xl group-hover:bg-primarymid group-hover:text-white transition-colors">
                                 <el-icon size="24"><Grid /></el-icon>
                             </div>
                             <el-icon class="text-gray-300"><ArrowRight /></el-icon>
@@ -91,7 +91,7 @@
             <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
                 
                 <!-- Panel financiero destacado -->
-                <div class="lg:col-span-2 bg-gradient-to-br from-slate-800 to-slate-900 rounded-[32px] p-8 md:p-10 shadow-lg text-white relative overflow-hidden flex flex-col justify-between min-h-[250px]">
+                <div class="lg:col-span-2 bg-gradient-to-br from-primary to-primarydark rounded-[32px] p-8 md:p-10 shadow-lg text-white relative overflow-hidden flex flex-col justify-between min-h-[250px]">
                     <div class="absolute right-0 top-0 w-64 h-full bg-white/5 skew-x-12 translate-x-20"></div>
                     
                     <div class="relative z-10 mb-6">
@@ -112,7 +112,7 @@
                 <!-- Gestión de Terrenos -->
                 <div class="bg-white rounded-[32px] p-8 shadow-sm border border-gray-100 flex flex-col justify-between">
                     <div>
-                        <div class="w-12 h-12 bg-indigo-50 text-indigo-600 rounded-2xl flex items-center justify-center mb-6">
+                        <div class="w-12 h-12 bg-primarylight text-primary rounded-2xl flex items-center justify-center mb-6">
                             <el-icon size="24"><MapLocation /></el-icon>
                         </div>
                         <h3 class="text-xl font-bold text-gray-900 mb-2">Terrenos y Lotes</h3>
@@ -121,10 +121,10 @@
 
                     <div class="space-y-3">
                         <el-button @click="router.get(route('subdivisions.index'))" class="w-full !justify-start !rounded-xl !bg-gray-50 hover:!bg-gray-100 !border-none !text-gray-700 font-bold" size="large">
-                            <el-icon class="mr-2 text-indigo-500"><Menu /></el-icon> Fraccionamientos
+                            <el-icon class="mr-2 text-primarymid"><Menu /></el-icon> Fraccionamientos
                         </el-button>
                         <el-button @click="router.get(route('batches.create'))" class="w-full !justify-start !rounded-xl !bg-gray-50 hover:!bg-gray-100 !border-none !text-gray-700 font-bold" size="large">
-                            <el-icon class="mr-2 text-indigo-500"><Plus /></el-icon> Añadir Lote
+                            <el-icon class="mr-2 text-primarymid"><Plus /></el-icon> Añadir Lote
                         </el-button>
                     </div>
                 </div>

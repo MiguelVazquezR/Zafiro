@@ -6,7 +6,7 @@
             
             <!-- Encabezado de la página -->
             <div class="flex items-center gap-3 mb-8 px-2">
-                <div class="p-3 bg-indigo-100 text-indigo-600 rounded-2xl">
+                <div class="p-3 bg-primarylight text-primary rounded-2xl">
                     <el-icon size="24"><Message /></el-icon>
                 </div>
                 <div>
@@ -21,7 +21,7 @@
                 <!-- Barra de Acciones (Botones) -->
                 <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-6">
                     <div class="text-sm font-semibold text-gray-500">
-                        <span v-if="selectedMessages.length > 0" class="text-indigo-600 bg-indigo-50 px-3 py-1 rounded-full">
+                        <span v-if="selectedMessages.length > 0" class="text-primary bg-primarylight px-3 py-1 rounded-full">
                             {{ selectedMessages.length }} seleccionado(s)
                         </span>
                         <span v-else>Selecciona mensajes para gestionar</span>
@@ -31,7 +31,7 @@
                         <el-button 
                             @click="markAsDispatched" 
                             type="primary" 
-                            class="one-ui-btn !rounded-xl !border-none !bg-indigo-50 !text-indigo-700 hover:!bg-indigo-100" 
+                            class="one-ui-btn !rounded-xl !border-none !bg-primarylight !text-primary hover:!bg-primarylight" 
                             :disabled="disableMassiveActions">
                             <el-icon class="mr-2"><Check /></el-icon>
                             Marcar como atendidos

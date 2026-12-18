@@ -3,7 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Finanzas · Ingeniería Zafiro</title>
+  <title>Finanzas · ASTREA</title>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#002756">
   <meta name="csrf-token" content="{{ csrf_token() }}" />
   <script>
     /* Estado que entrega Laravel (tabla finance_panel_states).
@@ -14,12 +18,13 @@
   </script>
   <style>
     :root {
-      --navy: #0c1e33;
-      --navy-2: #16324f;
-      --sapphire: #1a6fb5;
-      --sapphire-d: #125a96;
-      --gold: #c4a35a;
-      --gold-s: #e8d5a3;
+      /* Paleta ASTREA: azul marino + gris (antes azul + dorado) */
+      --navy: #001b3a;
+      --navy-2: #002756;
+      --sapphire: #0b4e96;
+      --sapphire-d: #002756;
+      --gold: #555c63;      /* Gris ASTREA (antes dorado) */
+      --gold-s: #cbd2db;    /* Gris claro ASTREA (antes dorado claro) */
       --bg: #eef2f6;
       --card: #ffffff;
       --ink: #1a2330;
@@ -70,7 +75,7 @@
       text-align: left; padding: 10px 12px; border-radius: 8px;
     }
     .nav button:hover { background: rgba(255,255,255,.06); color: #fff; }
-    .nav button.active { background: rgba(26,111,181,.35); color: #fff; box-shadow: inset 3px 0 0 var(--gold); }
+    .nav button.active { background: rgba(11,78,150,.55); color: #fff; box-shadow: inset 3px 0 0 var(--gold-s); }
     .side-foot { padding: 14px 18px 18px; font-size: 12px; color: #8ea0b5; border-top: 1px solid rgba(255,255,255,.08); }
 
     .main { flex: 1; min-width: 0; display: flex; flex-direction: column; }
@@ -118,7 +123,7 @@
     }
     .btn:hover { background: var(--sapphire-d); }
     .btn.ghost { background: #fff; color: var(--ink); border: 1px solid var(--line); }
-    .btn.gold { background: var(--gold); color: var(--navy); }
+    .btn.gold { background: var(--gold); color: #fff; }
     .btn.danger { background: var(--bad); }
     .btn.sm { padding: 6px 10px; font-size: 13px; font-weight: 600; }
     .btn-row { display: flex; gap: 6px; flex-wrap: wrap; }
@@ -240,7 +245,7 @@
 <body>
   <aside class="sidebar">
     <div class="brand">
-      <div class="brand-kicker">Ingeniería Zafiro</div>
+      <div class="brand-kicker">ASTREA</div>
       <h1>Finanzas</h1>
     </div>
     <nav class="nav" id="nav">
@@ -370,7 +375,7 @@
     return {
       version: VERSION_ESQUEMA,
       meta: {
-        empresa: "Ingeniería Zafiro",
+        empresa: "ASTREA",
         moneda: "MXN",
         demostracion: false,
         creadoEn: new Date().toISOString(),
@@ -480,7 +485,7 @@
       throw new Error("importarDatos espera un JSON o un objeto.");
     }
     if (!objeto.clientes && !objeto.movimientos && !objeto.cuentas) {
-      throw new Error("El archivo no tiene la estructura de Finanzas Zafiro.");
+      throw new Error("El archivo no tiene la estructura de Finanzas ASTREA.");
     }
     objeto.meta = Object.assign({}, objeto.meta || {}, {
       demostracion: false,
@@ -2372,7 +2377,7 @@
       '<button class="btn ghost" type="button" onclick="window.print()">Imprimir</button></div>' +
       '<div class="card er-card"><div class="pad">' +
       '<div class="split"><h3>Estado de Resultados</h3><span class="muted">' + esc(d) + " — " + esc(h) + "</span></div>" +
-      '<p class="muted">Ingeniería Zafiro · ' + esc(ambitoActivo === "personal" ? "ámbito personal" : ambitoActivo === "consolidado" ? "consolidado" : "ámbito empresa") + '. No incluye transferencias, pagos de tarjeta, aportaciones de capital, reembolsos ni retiros de socio.</p>' +
+      '<p class="muted">ASTREA · ' + esc(ambitoActivo === "personal" ? "ámbito personal" : ambitoActivo === "consolidado" ? "consolidado" : "ámbito empresa") + '. No incluye transferencias, pagos de tarjeta, aportaciones de capital, reembolsos ni retiros de socio.</p>' +
       '<table class="data er-table"><thead><tr><th>Concepto</th><th class="num">Importe (Sin IVA / Subtotal)</th><th class="num">Total (Con IVA)</th></tr></thead><tbody>' +
       '<tr class="er-sec"><td colspan="3">(+) INGRESOS OPERATIVOS</td></tr>' +
       filasEstado(er.ingresos.lineas) +
@@ -2409,7 +2414,7 @@
       '<div class="card pad"><h3>Importar</h3><p class="muted">Reemplaza los datos guardados en el servidor por el contenido del archivo. Haz una exportación antes.</p>' +
       '<input type="file" id="fileImport" accept="application/json,.json"><div style="height:8px"></div>' +
       '<button class="btn ghost" type="button" data-act="importar">Importar archivo</button></div>' +
-      '<div class="card pad"><h3>Datos de ejemplo</h3><p class="muted">Carga el escenario de Ingeniería Zafiro (sobrescribe lo actual).</p>' +
+      '<div class="card pad"><h3>Datos de ejemplo</h3><p class="muted">Carga el escenario de ASTREA (sobrescribe lo actual).</p>' +
       '<button class="btn gold" type="button" data-act="demo">Cargar demostración</button></div>' +
       '<div class="card pad"><h3>Vaciar datos</h3><p class="muted">Elimina de la base de datos las cuentas, clientes, proyectos y movimientos, y deja el modelo vacío con los catálogos base.</p>' +
       '<button class="btn danger" type="button" data-act="reset">Eliminar todos los datos</button></div>' +

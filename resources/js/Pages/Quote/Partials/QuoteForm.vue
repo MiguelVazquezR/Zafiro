@@ -129,7 +129,7 @@ const paymentConditions = [
 :deep(.one-ui-input .el-input__wrapper.is-focus),
 :deep(.one-ui-input .el-textarea__inner:focus) {
     background-color: #ffffff;
-    border-color: #6366f1;
-    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1) !important;
+    border-color: #002756;
+    box-shadow: 0 0 0 4px rgba(0, 39, 86, 0.12) !important;
 }
 </style>
